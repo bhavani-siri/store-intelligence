@@ -16,7 +16,7 @@ docker compose up --build -d
 ./pipeline/run.sh ./clips http://localhost:8000
 ```
 
-The API is now live at **http://localhost:8000**  
+The API is now live at **http://localhost:8000/docs**  
 The dashboard is live at **http://localhost:3000** (terminal via Rich)
 
 ---
