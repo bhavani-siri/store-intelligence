@@ -1,0 +1,36 @@
+# Dataset and video files — DO NOT COMMIT
+clips/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.zip
+*.jsonl
+pipeline/output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Models
+*.pt
+*.pth
+*.onnx
+
+# Docker
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store

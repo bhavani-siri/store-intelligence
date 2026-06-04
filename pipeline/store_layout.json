@@ -1,0 +1,42 @@
+{
+  "store_id": "ST1008",
+  "store_name": "Purplle Mumbai Store 1008",
+  "open_hours": {"open": "10:00", "close": "22:00"},
+  "cameras": {
+    "CAM_ENTRY_01": {"type": "ENTRY", "description": "Main entrance/exit"},
+    "CAM_FLOOR_01": {"type": "FLOOR", "description": "Main floor coverage"},
+    "CAM_BILLING_01": {"type": "BILLING", "description": "Billing counter area"}
+  },
+  "zones": {
+    "SKINCARE": {
+      "zone_name": "Skincare Zone",
+      "sku_category": "MOISTURISER",
+      "x1": 0.0, "y1": 0.0, "x2": 0.33, "y2": 0.5
+    },
+    "MAKEUP": {
+      "zone_name": "Makeup Zone",
+      "sku_category": "LIPSTICK",
+      "x1": 0.33, "y1": 0.0, "x2": 0.66, "y2": 0.5
+    },
+    "HAIRCARE": {
+      "zone_name": "Haircare Zone",
+      "sku_category": "SHAMPOO",
+      "x1": 0.66, "y1": 0.0, "x2": 1.0, "y2": 0.5
+    },
+    "FRAGRANCE": {
+      "zone_name": "Fragrance Zone",
+      "sku_category": "PERFUME",
+      "x1": 0.0, "y1": 0.5, "x2": 0.33, "y2": 1.0
+    },
+    "OFFERS": {
+      "zone_name": "Offers & Promotions",
+      "sku_category": "MISC",
+      "x1": 0.33, "y1": 0.5, "x2": 0.66, "y2": 1.0
+    },
+    "BILLING": {
+      "zone_name": "Billing Counter",
+      "sku_category": null,
+      "x1": 0.66, "y1": 0.5, "x2": 1.0, "y2": 1.0
+    }
+  }
+}

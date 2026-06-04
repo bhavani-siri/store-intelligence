@@ -1,0 +1,94 @@
+{
+  "store_id": "ST1008",
+  "store_name": "Purplle Store ST1008",
+  "city": "Mumbai",
+  "open_hours": { "open": "10:00", "close": "22:00" },
+
+  "cameras": {
+    "ST1008_CAM_ENTRY_01": {
+      "type": "ENTRY",
+      "description": "Main entrance/exit threshold — south facing",
+      "entry_threshold_y_norm": 0.55
+    },
+    "ST1008_CAM_FLOOR_01": {
+      "type": "FLOOR",
+      "description": "Main floor, covers shelves and display zones",
+      "covers_zones": ["SKINCARE", "MAKEUP", "HAIRCARE", "FRAGRANCE", "OFFERS"]
+    },
+    "ST1008_CAM_BILLING_01": {
+      "type": "BILLING",
+      "description": "Billing counter area — right wall",
+      "covers_zones": ["BILLING_COUNTER"]
+    }
+  },
+
+  "zones": {
+    "SKINCARE": {
+      "zone_name": "Skincare & Moisturisers",
+      "sku_category": "SKINCARE",
+      "brands": ["Foxtale", "DERMDOC", "Good Vibes", "Purplle"],
+      "is_revenue_zone": true,
+      "camera_id": "ST1008_CAM_FLOOR_01",
+      "x1": 0.0, "y1": 0.0, "x2": 0.33, "y2": 0.5
+    },
+    "MAKEUP": {
+      "zone_name": "Makeup & Colour Cosmetics",
+      "sku_category": "MAKEUP",
+      "brands": ["Faces Canada", "NY Bae", "Renee", "Purplle"],
+      "is_revenue_zone": true,
+      "camera_id": "ST1008_CAM_FLOOR_01",
+      "x1": 0.33, "y1": 0.0, "x2": 0.66, "y2": 0.5
+    },
+    "HAIRCARE": {
+      "zone_name": "Haircare",
+      "sku_category": "HAIRCARE",
+      "brands": ["Good Vibes", "Purplle"],
+      "is_revenue_zone": true,
+      "camera_id": "ST1008_CAM_FLOOR_01",
+      "x1": 0.66, "y1": 0.0, "x2": 1.0, "y2": 0.5
+    },
+    "FRAGRANCE": {
+      "zone_name": "Fragrance & Body Care",
+      "sku_category": "FRAGRANCE",
+      "brands": ["Purplle", "Renee"],
+      "is_revenue_zone": true,
+      "camera_id": "ST1008_CAM_FLOOR_01",
+      "x1": 0.0, "y1": 0.5, "x2": 0.25, "y2": 1.0
+    },
+    "OFFERS": {
+      "zone_name": "Offers & Promotions Display",
+      "sku_category": "MISC",
+      "brands": [],
+      "is_revenue_zone": false,
+      "camera_id": "ST1008_CAM_FLOOR_01",
+      "x1": 0.25, "y1": 0.5, "x2": 0.60, "y2": 1.0
+    },
+    "ACCESSORIES": {
+      "zone_name": "Beauty Tools & Accessories",
+      "sku_category": "ACCESSORIES",
+      "brands": ["GUBB", "Purplle"],
+      "is_revenue_zone": true,
+      "camera_id": "ST1008_CAM_FLOOR_01",
+      "x1": 0.60, "y1": 0.5, "x2": 0.85, "y2": 1.0
+    },
+    "BILLING_COUNTER": {
+      "zone_name": "Billing Counter Queue",
+      "sku_category": null,
+      "brands": [],
+      "is_revenue_zone": false,
+      "camera_id": "ST1008_CAM_BILLING_01",
+      "x1": 0.0, "y1": 0.0, "x2": 1.0, "y2": 1.0
+    }
+  },
+
+  "pos_correlation": {
+    "window_minutes": 5,
+    "billing_zone_id": "BILLING_COUNTER"
+  },
+
+  "staff_detection": {
+    "uniform_hsv_hue_min": 90,
+    "uniform_hsv_hue_max": 130,
+    "uniform_coverage_threshold": 0.30
+  }
+}
